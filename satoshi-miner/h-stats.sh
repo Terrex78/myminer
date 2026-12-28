@@ -1,7 +1,7 @@
 
 #!/usr/bin/env bash
 
-. /hive/miners/custom/myminer/h-manifest.conf
+. /hive/miners/custom/satoshi-miner/h-manifest.conf
 
 log_name="${CUSTOM_LOG_BASENAME}.log"
 
@@ -15,7 +15,7 @@ if [[ -f $log_name ]]; then
 
 fi
 
-uptime=$(ps -p $(pidof myminer) -o etimes= 2>/dev/null | tr -d ' ')
+uptime=$(ps -p $(pidof satoshi-miner) -o etimes= 2>/dev/null | tr -d ' ')
 
 [[ -z $uptime ]] && uptime=0
 

@@ -1,0 +1,1 @@
+/usr/bin/g++ CMakeFiles/satoshi-miner.dir/src/main.cu.o -o satoshi-miner  -lcudadevrt -lcudart_static -lrt -lpthread -ldl  -L"/usr/local/cuda-13.0/targets/x86_64-linux/lib/stubs" -L"/usr/local/cuda-13.0/targets/x86_64-linux/lib"

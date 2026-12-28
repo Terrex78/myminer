@@ -13,5 +13,5 @@ cd $(dirname $0)
 
 mkdir -p $(dirname "$CUSTOM_LOG_BASENAME")
 
-./myminer $(< $CUSTOM_CONFIG_FILENAME) 2>&1 | tee --append "${CUSTOM_LOG_BASENAME}.log"
+./satoshi-miner $(< $CUSTOM_CONFIG_FILENAME) 2>&1 | tee --append "${CUSTOM_LOG_BASENAME}.log"
 

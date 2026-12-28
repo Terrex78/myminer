@@ -197,7 +197,7 @@ private:
 
             }
 
-            send_raw("{\"id\":1,\"method\":\"mining.subscribe\",\"params\":[\"myminer/0.1.0\"]}\n");
+            send_raw("{\"id\":1,\"method\":\"mining.subscribe\",\"params\":[\"satoshi-miner/0.2.0\"]}\n");
 
             send_raw("{\"id\":2,\"method\":\"mining.authorize\",\"params\":[\"" + user_ + "\",\"" + pass_ + "\"]}\n");
 
