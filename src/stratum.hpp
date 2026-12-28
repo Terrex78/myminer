@@ -29,7 +29,7 @@ struct Job {
 
     uint64_t header_seed = 0;
 
-    uint64_t target = 0x0000FFFFFFFFFFFFULL;
+    uint64_t target = 0x00000000000000FFULL;
 
     bool valid = false;
 
